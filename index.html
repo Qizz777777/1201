@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>p5.js + Three.js 3D 低多邊形水上平台</title>
+  <!-- 載入 p5.js 函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <!-- 載入 Three.js 函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <style>
+    /* 移除預設邊距並隱藏捲軸 */
+    body { margin: 0; padding: 0; overflow: hidden; background-color: #cbe7f5; }
+  </style>
+</head>
+<body>
+  <!-- 先載入 3D 場景邏輯 -->
+  <script src="scene.js"></script>
+  <!-- 再載入 p5.js 主程式 -->
+  <script src="sketch.js"></script>
+</body>
+</html>
